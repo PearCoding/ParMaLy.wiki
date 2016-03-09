@@ -1,4 +1,3 @@
-# Links
 This page contains some links to resources about compiler construction and parser generation.
 These links contain more deeper theory than handled in this wiki.
 
