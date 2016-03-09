@@ -1,5 +1,3 @@
-# Welcome to the ParMaLy wiki!
-
 This is the little wiki for the **ParMaLy** software. 
 It contains some pages for the underlying and supported parsers, the 'how-to' use **ParMaLy** and a link to a page with links.
 
@@ -14,4 +12,4 @@ Have fun!
 
 ### Others
 * How-To use **ParMaLy**
-* Links
+* [Links](https://github.com/PearCoding/ParMaLy/wiki/Links)
