@@ -1,5 +1,5 @@
 This is the little wiki for the **ParMaLy** software. 
-It contains some pages for the underlying and supported parsers, the 'how-to' use **ParMaLy** and a link to a page with links.
+It contains some pages for the underlying and supported parsers, the 'how-to' use **ParMaLy** and a link to a page with links (the puns are real).
 
 Have fun!
 
