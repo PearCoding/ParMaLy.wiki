@@ -6,5 +6,6 @@ These links contain more deeper theory than handled in this wiki.
  My favorite website about the basics behind parsers. A very good starting point.
 * [Stephen Jacksons Website](http://web.cs.dal.ca/~sjackson/) -
  Has a good LARL(1) tutorial.
+* [Practical LR(k) Parser Construction](http://david.tribble.com/text/lrk_parsing.html)
 * _More coming soon._
 
