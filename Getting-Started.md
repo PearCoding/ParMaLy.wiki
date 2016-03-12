@@ -13,6 +13,7 @@ With Visual Studio
 
 With only .NET
 
+    nuget restore ParMaLy.sln
     msbuild /p:Configuration=Release ParMaLy.sln
 
 With Mono
