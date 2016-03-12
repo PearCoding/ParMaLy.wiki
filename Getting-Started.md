@@ -2,7 +2,7 @@ So you decided to give ParMaLy a try. Good. This little tutorial will show you h
 
 ## Prerequisites
 To compile and run the ParMaLy application you need:
-* .NET 3.5 or higher. (Mono with .NET 3.5 compabilit should be fine aswell)
+* .NET 3.5 or higher. (Mono with .NET 3.5 compability should be fine aswell)
 * NUnit (will be handled by NuGet packages)
 * .sln (Like Visual Studio 2010, Visual Studio 2013 or Visual Studio 2015, or xbuild with NuGet)
 
