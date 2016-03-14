@@ -1,5 +1,7 @@
 This page contains some links to resources about compiler construction and parser generation.
 These links contain more deeper theory than handled in this wiki.
+### Sets
+* [FIRST and FOLLOW sets (k=1)](https://www.cs.virginia.edu/~weimer/2009-4610/reading/FirstFollowLL.pdf)
 
 ### LR
 * [CS143: Compilers](http://web.stanford.edu/class/archive/cs/cs143/cs143.1128/) -
