@@ -13,3 +13,4 @@ These links contain more deeper theory than handled in this wiki.
 
 ### LL
 * [LL(1) Parsing](http://research.microsoft.com/en-us/um/people/abegel/cs164/ll1.html)
+* [LL(k) Parsing](http://www.slkpg.com/llkparse.html) - Good overview about different LL(k) approaches.
