@@ -1,7 +1,7 @@
 This page contains some links to resources about compiler construction and parser generation.
 These links contain more deeper theory than handled in this wiki.
 
-### Compiler construction
+### LR
 * [CS143: Compilers](http://web.stanford.edu/class/archive/cs/cs143/cs143.1128/) -
  My favorite website about the basics behind parsers. A very good starting point.
 * [Stephen Jacksons Website](http://web.cs.dal.ca/~sjackson/) -
@@ -10,3 +10,5 @@ These links contain more deeper theory than handled in this wiki.
 * [Quick Review Of LR and LARL Parsing Theory](http://www.seanerikoconnor.freeservers.com/ComputerScience/Compiler/ParserGeneratorAndParser/QuickReviewOfLRandLALRParsingTheory.html) - A really theory based review.
 * _More coming soon._
 
+### LL
+* [LL(1) Parsing](http://research.microsoft.com/en-us/um/people/abegel/cs164/ll1.html)
