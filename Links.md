@@ -17,4 +17,4 @@ These links contain more deeper theory than handled in this wiki.
 * [LL(k) Parsing](http://www.slkpg.com/llkparse.html) - Good overview about different LL(k) approaches.
 
 ### Other
-* [LL(k) and LR(k) approaches with SLL(k) and ANTLR](http://www.antlr.org/papers/parr.phd.thesis.pdf) - Really good thesis about some complex hybrids and the internal of the production ready ANTLR parser generator.
+* [LL(k) and LR(k) approaches with SLL(k) and ANTLR](http://www.antlr.org/papers/parr.phd.thesis.pdf) - Really good thesis about some complex hybrids and the internal of the production ready [ANTLR](http://www.antlr.org/) parser generator.
