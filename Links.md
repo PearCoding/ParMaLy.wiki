@@ -8,6 +8,7 @@ These links contain more deeper theory than handled in this wiki.
  Has a good LARL(1) tutorial.
 * [Practical LR(k) Parser Construction](http://david.tribble.com/text/lrk_parsing.html) - Sadly a bit incomplete, but still good.
 * [Quick Review Of LR and LARL Parsing Theory](http://www.seanerikoconnor.freeservers.com/ComputerScience/Compiler/ParserGeneratorAndParser/QuickReviewOfLRandLALRParsingTheory.html) - A really theory based review.
+* [German] [LR-Analyse](http://amor.cms.hu-berlin.de/~kunert/papers/lr-analyse/) - Contains a good PDF with stuff for all LR types.
 * _More coming soon._
 
 ### LL
