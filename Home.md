@@ -12,7 +12,7 @@ Have fun!
 * LALR(1)
 * LR(1)
 * _LR(k)_ (soon)
-* _LL(0)_ (soon)
+* LL(0)
 * LL(1)
 * _LL(k)_ (soon)
 * _Recursive-Descent Pseudo-Code_ (soon)
