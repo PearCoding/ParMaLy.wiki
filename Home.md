@@ -9,10 +9,11 @@ Have fun!
 ### Parsers
 * LR(0)
 * SLR(1)
-* _LALR(1)_ (soon)
+* LALR(1)
 * LR(1)
 * _LR(k)_ (soon)
 * _LL(0)_ (soon)
+* LL(1)
 * _LL(k)_ (soon)
 * _Recursive-Descent Pseudo-Code_ (soon)
 
