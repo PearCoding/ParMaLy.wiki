@@ -6,10 +6,10 @@ If you can not wait to play around, go to the page [Getting Started](https://git
 
 Have fun!
 
-### Supported Preprocessing
+### Supported Preprocessors (PMLA)
 * _Fix Left-Recursion_ (soon)
 
-### Supported Parsers
+### Supported Parsers (PMLG)
 * LR(0)
 * SLR(1)
 * LALR(1)
@@ -19,6 +19,10 @@ Have fun!
 * LL(1)
 * LL(k)
 * _Recursive-Descent Pseudo-Code_ (experimental)
+
+### Supported Runners (PMLR)
+* LL
+* _LR_ (soon)
 
 ### Others
 * [Getting Started](https://github.com/PearCoding/ParMaLy/wiki/Getting-Started)
