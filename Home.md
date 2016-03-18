@@ -6,7 +6,10 @@ If you can not wait to play around, go to the page [Getting Started](https://git
 
 Have fun!
 
-### Parsers
+### Supported Preprocessing
+* _Fix Left-Recursion_ (soon)
+
+### Supported Parsers
 * LR(0)
 * SLR(1)
 * LALR(1)
