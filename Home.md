@@ -6,6 +6,8 @@ If you can not wait to play around, go to the page [Getting Started](https://git
 
 Have fun!
 
+-----
+
 ### Supported Preprocessors ([PMLA](https://github.com/PearCoding/ParMaLy/wiki/PMLA))
 * _Fix Left-Recursion_ (soon)
 
