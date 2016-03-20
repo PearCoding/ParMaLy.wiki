@@ -16,7 +16,7 @@ Have fun!
 * SLR(1)
 * LALR(1)
 * LR(1)
-* _LR(k)_ (soon)
+* LR(k)
 * LL(0)
 * LL(1)
 * LL(k)
