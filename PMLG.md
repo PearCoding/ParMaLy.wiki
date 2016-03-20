@@ -1,4 +1,4 @@
-The PMLG (ParMaLy - Generator) is a parser type based generator which can generate tables, states and pseudo-code. A real code generator (like C, C++, Java, etc.) is not planned. You should use ANTLR or Bison instead.
+The PMLG (ParMaLy - Generator) is a parser type based generator which can generate tables, states and pseudo-code. A real code generator (like C, C++, Java, etc.) is not planned. You should use [ANTLR](http://antlr.org/) or [Bison](https://www.gnu.org/software/bison/) instead.
 
 ### Command Line Options
 
