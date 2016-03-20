@@ -1,10 +1,8 @@
 Welcome to the Wiki of the **ParMaLy** project.
 
-ParMaLy, short for **Par**ser Gram**ma**r Ana**ly**zer, is a tool to analyze and improve context-free grammar based on different techniques and parsers. This software does not replace tools like Bison/YACC however, due to the fact that it has no real Code Generator included. You are free to use the generated tables and build your own parser, which would be preferable anyway, if you have no time pressure (hehe, unrealistic). Remember: Best way to learn something is to implement it on your own.
+ParMaLy, short for **Par**ser Gram**ma**r Ana**ly**zer, is a tool to analyze and improve context-free grammar based on different techniques and parsers. This software does not replace tools like Bison/YACC however, due to the fact that it has no real Code Generator included. You are free to use the generated tables and build your own parser. Remember: Best way to learn something is to implement it on your own.
 
-If you can not wait to play around, go to the page [Getting Started](https://github.com/PearCoding/ParMaLy/wiki/Getting-Started) and start your journey!
-
-Have fun!
+If you need a starting point go to the page [Getting Started](https://github.com/PearCoding/ParMaLy/wiki/Getting-Started) and start your journey!
 
 -----
 
