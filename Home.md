@@ -13,10 +13,12 @@ Have fun!
 
 ### Supported Parsers ([PMLG](https://github.com/PearCoding/ParMaLy/wiki/PMLG))
 * LR(0)
-* SLR(1)
-* LALR(1)
 * LR(1)
 * LR(k)
+* SLR(1)
+* SLR(k,d)
+* LALR(1)
+* LALR(k)
 * LL(0)
 * LL(1)
 * LL(k)
@@ -24,7 +26,7 @@ Have fun!
 
 ### Supported Runners (PMLR)
 * LL
-* _LR_ (soon)
+* LR
 
 ### Others
 * [Getting Started](https://github.com/PearCoding/ParMaLy/wiki/Getting-Started)
