@@ -8,7 +8,7 @@ Have fun!
 
 -----
 
-### Supported Preprocessors ([PMLA](https://github.com/PearCoding/ParMaLy/wiki/PMLA))
+### Supported Preprocessor Actions ([PMLA](https://github.com/PearCoding/ParMaLy/wiki/PMLA))
 * Fix Left-Recursion
 
 ### Supported Parsers ([PMLG](https://github.com/PearCoding/ParMaLy/wiki/PMLG))
